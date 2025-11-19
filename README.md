@@ -232,20 +232,6 @@ Based on the fraudTest.csv dataset:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👥 Authors
 
-- **Your Name** - Initial work
-
-## 🙏 Acknowledgments
-
-- Dataset: Kaggle Fraud Detection Dataset
-- FastAPI framework and community
-- Scikit-learn and XGBoost teams
-
-## 📞 Contact
-
-For questions or support, please open an issue on GitHub.
-
----
 
 **Note**: This is a development version. For production deployment, additional security measures, monitoring, and scaling configurations are recommended.
