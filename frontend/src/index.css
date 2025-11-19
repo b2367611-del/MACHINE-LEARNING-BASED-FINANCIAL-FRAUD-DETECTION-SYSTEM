@@ -1,0 +1,89 @@
+@tailwind base;@tailwind base;
+
+@tailwind components;@tailwind components;
+
+@tailwind utilities;@tailwind utilities;
+
+
+
+body {@layer base {
+
+  margin: 0;  body {
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',    @apply bg-gray-50 text-gray-900;
+
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',  }
+
+    sans-serif;}
+
+  -webkit-font-smoothing: antialiased;
+
+  -moz-osx-font-smoothing: grayscale;@layer components {
+
+}  .btn-primary {
+
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+
+code {  }
+
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',  
+
+    monospace;  .btn-secondary {
+
+}    @apply bg-gray-200 hover:bg-gray-300 text-gray-900 font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2;
+  }
+  
+  .btn-danger {
+    @apply bg-danger-600 hover:bg-danger-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-danger-500 focus:ring-offset-2;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+  
+  .alert-critical {
+    @apply bg-danger-50 border border-danger-200 text-danger-800 p-4 rounded-lg;
+  }
+  
+  .alert-high {
+    @apply bg-warning-50 border border-warning-200 text-warning-800 p-4 rounded-lg;
+  }
+  
+  .alert-medium {
+    @apply bg-yellow-50 border border-yellow-200 text-yellow-800 p-4 rounded-lg;
+  }
+  
+  .alert-low {
+    @apply bg-blue-50 border border-blue-200 text-blue-800 p-4 rounded-lg;
+  }
+  
+  .fraud-score-critical {
+    @apply text-danger-600 font-bold;
+  }
+  
+  .fraud-score-high {
+    @apply text-warning-600 font-semibold;
+  }
+  
+  .fraud-score-medium {
+    @apply text-yellow-600 font-medium;
+  }
+  
+  .fraud-score-low {
+    @apply text-green-600 font-medium;
+  }
+}
+
+.loading-spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
